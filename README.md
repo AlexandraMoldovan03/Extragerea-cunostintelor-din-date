@@ -1,1 +1,1 @@
-# Extragerea-cunostintelor-din-date
+# Predicția timpului de rezolvare a bug-urilor software
